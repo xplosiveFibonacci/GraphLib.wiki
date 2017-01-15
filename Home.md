@@ -19,5 +19,8 @@ The other one decompose a directed graph into its Strongly Connected Components 
 
 The function provided in this library performs a decomposition into SCC in _**O(V+E)**_ time, where V is the number of vertices and E is the number of edges. The testing program, executed with graphs up to 3000 vertices size (and up to double number of edges) throw this graphic
 
+![](https://github.com/xplosiveFibonacci/GraphLib/blob/master/images/SCC_analisys.png)
+
+The SCC algorithm make use of two depth first search: one on the original graph, and one on the transpose graph of the original. In an adjacency-list representation of a graph, takes time O(V+E) to compute the corresponding transpose, since it needs to travel throw each adjacency list(|E|) of each vertex(|V|).
 
 
