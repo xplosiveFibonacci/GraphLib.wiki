@@ -1,4 +1,4 @@
-**CAUTION! These two algorithms mentioned here are not original. They are both extracted from T. H. Cormen, C. E. Leiserson, R. L. Rivest y C. Stein. Introduction to Algorithms. Third edition **
+**CAUTION! These two algorithms mentioned here are not original. They are both based from T. H. Cormen, C. E. Leiserson, R. L. Rivest y C. Stein. Introduction to Algorithms. Third edition **
 
 # ALGORITHMS
 With this library, as example of use, two particular algorithms are provided.  
