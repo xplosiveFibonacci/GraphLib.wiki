@@ -7,6 +7,7 @@ With this library, as example of use, two particular algorithms are provided.
 One is the topological sort of a graph, that is, a linear ordering of its vertices such that if the directed edge (u,v) is present in the graph, then u appears before v in the ordering. Topological sort is only applicable to DAGs (Directed Acyclic Graphs).
 
 The function provided here perform a topological sort in time **O(V + E)**, where V is the number of vertices and E is the number of edges. The testing program, executed with graphs up to 3000 vertices size (and up to double number of edges) throw this graphic
+
 ![](https://github.com/xplosiveFibonacci/GraphLib/blob/master/TS_analisys.png)
 
 ## STRONGLY CONNECTED COMPONENTS
