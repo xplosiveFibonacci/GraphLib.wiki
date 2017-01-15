@@ -1,5 +1,3 @@
-Welcome to the GraphLib wiki!
-
 # ALGORITHMS
 With this library, as example of use, two particular algorithms are provided.  
 
