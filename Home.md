@@ -13,7 +13,7 @@ The topological sort algorithm works as follows: A depth first search is execute
 Note : _time is a discrete measure of the steps given in a graph search. Time is 0 when the search begins an is increased every time a step is taken._
 
 ## STRONGLY CONNECTED COMPONENTS
-The other one decompose a directed graph into its Strongly Connected Components (so we'll call this algorithm SCC). A strongly connected component of a graph G is a subset of vertices where all the vertices of the subset are reacheable from each other, that is, for every vertices of the subset, exist one path that connects both
+The other one decompose a directed graph into its Strongly Connected Components (so we'll call this algorithm SCC). A strongly connected component of a graph G is a subset of vertices where all the vertices of the subset are reacheable from each other, that is, for every pair vertices of the subset, exist one path that connects both
 
 The function provided in this library performs a decomposition into SCC in _**O(V+E)**_ time, where V is the number of vertices and E is the number of edges. The testing program, executed with graphs up to 3000 vertices size (and up to double number of edges) throw this graphic
 
