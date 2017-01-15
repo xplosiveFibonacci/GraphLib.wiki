@@ -19,6 +19,6 @@ The function provided in this library performs a decomposition into SCC in _**O(
 
 ![](https://github.com/xplosiveFibonacci/GraphLib/blob/master/images/SCC_analisys.png)
 
-The SCC algorithm make use of two depth first search: one on the original graph, and one on the transpose graph of the original. In an adjacency-list representation of a graph, takes time O(V+E) to compute the corresponding transpose, since it needs to travel throw each adjacency list(|E|) of each vertex(|V|).
+The SCC algorithm make use of two depth first search: one on the original graph, and one on the transpose graph of the original. In an adjacency-list representation of a graph, takes time O(V+E) to compute the corresponding transpose, since it needs to travel throw each adjacency list(|E|) of each vertex(|V|). As we have seen before, a depth first search takes O(V+E) time too, so the total time is 2 * (O(V+E)) = O(V+E)
 
 
