@@ -8,7 +8,11 @@ One is the topological sort of a graph, that is, a linear ordering of its vertic
 
 The function provided here perform a topological sort in time **O(V + E)**, where V is the number of vertices and E is the number of edges. The testing program, executed with graphs up to 3000 vertices size (and up to double number of edges) throw this graphic
 
-![](https://github.com/xplosiveFibonacci/GraphLib/blob/master/TS_analisys.png)
+![](https://github.com/xplosiveFibonacci/GraphLib/blob/master/images/TS_analisys.png)
+
+The topological sort algorithm works as follows: A depth first search is executed over the graph, with the aim of calculate the finished times* of each vertex (that is, the time in which all the children of a given vertex have been visited). This takes O(V + E) time, since we have to go over the entire graph. Once we have calculated this, we need to return the vertices ordered by time. Since to sort a collection of items (vertices in this case) could be expensive, we can integrate the sorting into the search, taking advantage of the fact that the vertices will finished in the order we are looking for! Then, we just need to push in a container (in this case a list) the vertices as they finish.
 
 ## STRONGLY CONNECTED COMPONENTS
 The other one decompose a directed graph into its Strongly Connected Components (so we'll call this algorithm SCC). A strongly connected component of a graph G is a subset of vertices where all the vertices of the subset are reacheable from each other, that is, for every vertices of the subset, exist one path that connects both
+
+
